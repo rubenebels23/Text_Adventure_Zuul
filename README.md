@@ -3,17 +3,10 @@ The Sewers 🕹️
 A simple text-based adventure game written in C#.
 Explore the sewers, collect items, fight enemies, and try to escape.
 
-How to Play
-
-Clone or download this repo.
-
-Open in Visual Studio (or any C# IDE).
-
-Build and run the project.
 
 Type commands into the console.
 
-Commands
+Commands:
 
 help – show available commands
 
@@ -31,13 +24,7 @@ quit – exit the game
 
 Items
 
-Slingshot 🎯 – reusable weapon
 
-Water pistol 💦 – weak starter weapon
-
-Key 🔑 – unlock the vault (use key vault)
-
-Drill 🛠️ – escape through the stairwell
 
 ## How to play
 
